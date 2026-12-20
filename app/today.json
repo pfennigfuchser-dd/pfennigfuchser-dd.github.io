@@ -1,14 +1,14 @@
 {
   "brand": "Pfennigfuchser Dresden",
   "claim": "Jeden Tag. Jeder Pfennig.",
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T08:47:29+00:00",
-  "basket_savings": "10,16 €",
-  "n_products": 13,
-  "sum_pack_cheap": "28,18 €",
-  "sum_pack_dear": "45,25 €",
-  "bon_nr": 133,
-  "fun_fact": "Eigenmarke drin, Markenpreis gespart.",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:38:03+00:00",
+  "basket_savings": "9,60 €",
+  "n_products": 11,
+  "sum_pack_cheap": "26,79 €",
+  "sum_pack_dear": "41,53 €",
+  "bon_nr": 134,
+  "fun_fact": "11 der 11 Tagessieger sind heute Aktionspreise.",
   "is_demo": false,
   "sources": [
     "marktguru"
@@ -21,19 +21,18 @@
       "emoji": "🥩",
       "category": "Fleisch",
       "cheapest": {
-        "chain": "Aldi",
-        "color": "#00005f",
+        "chain": "Lidl",
+        "color": "#0050aa",
         "price": "4,99 €/kg",
         "is_promo": true,
-        "brand": null,
-        "raw_label": "Gemischtes Hackfleisch XXL · Frisch; aus 70% Schweine- und 30% Rindfleisch; vielseitig ve",
+        "brand": "Metzgerfrisch",
+        "raw_label": "Metzgerfrisch Hackfleisch Gemischt XXL · Je 1,5 kg",
         "vs": "Rewe"
       },
-      "savings": "4,91 €",
+      "savings": "4,97 €",
       "is_30d_low": false,
-      "history_days": 162,
+      "history_days": 163,
       "spark": [
-        698,
         624,
         624,
         624,
@@ -51,6 +50,7 @@
         583,
         583,
         583,
+        499,
         499,
         499,
         499,
@@ -65,7 +65,6 @@
         499
       ],
       "spark_dates": [
-        "2026-11-14",
         "2026-11-15",
         "2026-11-16",
         "2026-11-17",
@@ -94,16 +93,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "offers": [
-        {
-          "chain": "Aldi",
-          "color": "#00005f",
-          "price": "4,99 €/kg",
-          "is_promo": true,
-          "brand": null
-        },
         {
           "chain": "Lidl",
           "color": "#0050aa",
@@ -112,11 +105,11 @@
           "brand": "Metzgerfrisch"
         },
         {
-          "chain": "Penny",
-          "color": "#CD1414",
+          "chain": "Netto",
+          "color": "#C9A100",
           "price": "6,24 €/kg",
           "is_promo": true,
-          "brand": "Mühlenhof"
+          "brand": "Gut Ponholz"
         },
         {
           "chain": "Kaufland",
@@ -128,235 +121,9 @@
         {
           "chain": "Rewe",
           "color": "#cc0000",
-          "price": "9,90 €/kg",
+          "price": "9,96 €/kg",
           "is_promo": true,
-          "brand": null
-        }
-      ]
-    },
-    {
-      "id": "aepfel",
-      "name": "Äpfel",
-      "spec": "Tafeläpfel",
-      "emoji": "🍎",
-      "category": "Obst",
-      "cheapest": {
-        "chain": "Netto",
-        "color": "#C9A100",
-        "price": "1,25 €/kg",
-        "is_promo": true,
-        "brand": "Heimat",
-        "raw_label": "Heimat Äpfel XXL · rot 2 kg Beutel Deutschland, Kl. II",
-        "vs": "Rewe"
-      },
-      "savings": "2,19 €",
-      "is_30d_low": false,
-      "history_days": 162,
-      "spark": [
-        126,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        111,
-        111,
-        111,
-        111,
-        99,
-        99,
-        99,
-        99,
-        99,
-        99,
-        149,
-        149,
-        149,
-        149,
-        149,
-        149,
-        125,
-        125,
-        125,
-        125,
-        125,
-        125,
-        125
-      ],
-      "spark_dates": [
-        "2026-11-14",
-        "2026-11-15",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-21",
-        "2026-11-22",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-28",
-        "2026-11-29",
-        "2026-11-30",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19"
-      ],
-      "offers": [
-        {
-          "chain": "Netto",
-          "color": "#C9A100",
-          "price": "1,25 €/kg",
-          "is_promo": true,
-          "brand": "Heimat"
-        },
-        {
-          "chain": "Aldi",
-          "color": "#00005f",
-          "price": "1,66 €/kg",
-          "is_promo": true,
-          "brand": null
-        },
-        {
-          "chain": "Rewe",
-          "color": "#cc0000",
-          "price": "3,44 €/kg",
-          "is_promo": true,
-          "brand": "Rewe Bio"
-        }
-      ]
-    },
-    {
-      "id": "kartoffeln",
-      "name": "Kartoffeln",
-      "spec": "festkochend, 2,5 kg",
-      "emoji": "🥔",
-      "category": "Gemüse",
-      "cheapest": {
-        "chain": "Aldi",
-        "color": "#00005f",
-        "price": "0,60 €/kg",
-        "is_promo": true,
-        "brand": null,
-        "raw_label": "Speisekartoffeln XXL · Festkochend; Deutschland; 5-kg-Netz",
-        "vs": "Rewe"
-      },
-      "savings": "1,19 €",
-      "is_30d_low": false,
-      "history_days": 162,
-      "spark": [
-        67,
-        67,
-        67,
-        67,
-        67,
-        67,
-        67,
-        112,
-        112,
-        112,
-        112,
-        92,
-        92,
-        92,
-        92,
-        92,
-        92,
-        90,
-        60,
-        60,
-        60,
-        60,
-        60,
-        60,
-        60,
-        60,
-        60,
-        60,
-        60,
-        60
-      ],
-      "spark_dates": [
-        "2026-11-14",
-        "2026-11-15",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-21",
-        "2026-11-22",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-28",
-        "2026-11-29",
-        "2026-11-30",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19"
-      ],
-      "offers": [
-        {
-          "chain": "Aldi",
-          "color": "#00005f",
-          "price": "0,60 €/kg",
-          "is_promo": true,
-          "brand": null
-        },
-        {
-          "chain": "Netto",
-          "color": "#C9A100",
-          "price": "0,60 €/kg",
-          "is_promo": true,
-          "brand": null
-        },
-        {
-          "chain": "Kaufland",
-          "color": "#E10915",
-          "price": "0,80 €/kg",
-          "is_promo": true,
-          "brand": null
-        },
-        {
-          "chain": "Penny",
-          "color": "#CD1414",
-          "price": "1,49 €/kg",
-          "is_promo": true,
-          "brand": null
-        },
-        {
-          "chain": "Rewe",
-          "color": "#cc0000",
-          "price": "1,79 €/kg",
-          "is_promo": true,
-          "brand": "Rewe Beste Wahl"
+          "brand": "Metzgerei Wilhelm Brandenburg"
         }
       ]
     },
@@ -375,11 +142,10 @@
         "raw_label": "Barissimo Kaffee Classic · Gemahlen; 500-g Packung",
         "vs": "Lidl"
       },
-      "savings": "1,00 €",
+      "savings": "2,50 €",
       "is_30d_low": false,
-      "history_days": 162,
+      "history_days": 163,
       "spark": [
-        100,
         98,
         98,
         98,
@@ -404,6 +170,7 @@
         60,
         95,
         95,
+        80,
         80,
         80,
         80,
@@ -411,7 +178,6 @@
         80
       ],
       "spark_dates": [
-        "2026-11-14",
         "2026-11-15",
         "2026-11-16",
         "2026-11-17",
@@ -440,7 +206,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "offers": [
         {
@@ -453,16 +220,249 @@
         {
           "chain": "Penny",
           "color": "#CD1414",
-          "price": "0,95 €/100 g",
+          "price": "0,98 €/100 g",
           "is_promo": true,
-          "brand": "Melitta"
+          "brand": "Dallmayr"
         },
         {
           "chain": "Lidl",
           "color": "#0050aa",
-          "price": "1,00 €/100 g",
+          "price": "1,30 €/100 g",
           "is_promo": true,
-          "brand": "Melitta"
+          "brand": "Mövenpick"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "spec": "festkochend, 2,5 kg",
+      "emoji": "🥔",
+      "category": "Gemüse",
+      "cheapest": {
+        "chain": "Netto",
+        "color": "#C9A100",
+        "price": "1,00 €/kg",
+        "is_promo": true,
+        "brand": "Pfanni",
+        "raw_label": "Pfanni Speisekartoffeln · Deutschland, Unsere Besten versch. Kocheigenschaften 2,5 kg",
+        "vs": "Lidl"
+      },
+      "savings": "1,19 €",
+      "is_30d_low": false,
+      "history_days": 163,
+      "spark": [
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        112,
+        112,
+        112,
+        112,
+        92,
+        92,
+        92,
+        92,
+        92,
+        92,
+        90,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        100
+      ],
+      "spark_dates": [
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "offers": [
+        {
+          "chain": "Netto",
+          "color": "#C9A100",
+          "price": "1,00 €/kg",
+          "is_promo": true,
+          "brand": "Pfanni"
+        },
+        {
+          "chain": "Penny",
+          "color": "#CD1414",
+          "price": "1,29 €/kg",
+          "is_promo": true,
+          "brand": "Best Moments"
+        },
+        {
+          "chain": "Kaufland",
+          "color": "#E10915",
+          "price": "1,33 €/kg",
+          "is_promo": true,
+          "brand": "Parmentine"
+        },
+        {
+          "chain": "Aldi",
+          "color": "#00005f",
+          "price": "1,39 €/kg",
+          "is_promo": true,
+          "brand": null
+        },
+        {
+          "chain": "Lidl",
+          "color": "#0050aa",
+          "price": "2,19 €/kg",
+          "is_promo": true,
+          "brand": null
+        }
+      ]
+    },
+    {
+      "id": "aepfel",
+      "name": "Äpfel",
+      "spec": "Tafeläpfel",
+      "emoji": "🍎",
+      "category": "Obst",
+      "cheapest": {
+        "chain": "Penny",
+        "color": "#CD1414",
+        "price": "1,11 €/kg",
+        "is_promo": true,
+        "brand": "Marktliebe",
+        "raw_label": "Marktliebe Äpfel · Deutsche rote Äpfel Kl. II, je 2-kg-Beutel",
+        "vs": "Kaufland"
+      },
+      "savings": "0,88 €",
+      "is_30d_low": false,
+      "history_days": 163,
+      "spark": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        111,
+        111,
+        111,
+        111,
+        99,
+        99,
+        99,
+        99,
+        99,
+        99,
+        149,
+        149,
+        149,
+        149,
+        149,
+        149,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        111
+      ],
+      "spark_dates": [
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "offers": [
+        {
+          "chain": "Penny",
+          "color": "#CD1414",
+          "price": "1,11 €/kg",
+          "is_promo": true,
+          "brand": "Marktliebe"
+        },
+        {
+          "chain": "Aldi",
+          "color": "#00005f",
+          "price": "1,66 €/kg",
+          "is_promo": true,
+          "brand": null
+        },
+        {
+          "chain": "Netto",
+          "color": "#C9A100",
+          "price": "1,79 €/kg",
+          "is_promo": true,
+          "brand": "Lieblings"
+        },
+        {
+          "chain": "Kaufland",
+          "color": "#E10915",
+          "price": "1,99 €/kg",
+          "is_promo": true,
+          "brand": null
         }
       ]
     },
@@ -479,14 +479,13 @@
         "is_promo": true,
         "brand": "Milchwolke",
         "raw_label": "Milchwolke Deutsche Marken­butter · Mildgesäuert; 82% Fett; 250-g-Packung",
-        "vs": "Rewe"
+        "vs": "Lidl"
       },
-      "savings": "0,77 €",
+      "savings": "0,06 €",
       "is_30d_low": false,
-      "history_days": 162,
+      "history_days": 163,
       "spark": [
         44,
-        44,
         40,
         40,
         40,
@@ -510,6 +509,7 @@
         80,
         38,
         38,
+        36,
         36,
         36,
         36,
@@ -517,7 +517,6 @@
         36
       ],
       "spark_dates": [
-        "2026-11-13",
         "2026-11-14",
         "2026-11-15",
         "2026-11-16",
@@ -546,7 +545,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "offers": [
         {
@@ -557,18 +557,11 @@
           "brand": "Milchwolke"
         },
         {
-          "chain": "Penny",
-          "color": "#CD1414",
-          "price": "0,40 €/100 g",
+          "chain": "Lidl",
+          "color": "#0050aa",
+          "price": "0,38 €/100 g",
           "is_promo": true,
-          "brand": "Meggle"
-        },
-        {
-          "chain": "Rewe",
-          "color": "#cc0000",
-          "price": "0,66 €/100 g",
-          "is_promo": true,
-          "brand": "Rewe Beste Wahl"
+          "brand": "Weihenstephan"
         }
       ]
     },
@@ -579,19 +572,18 @@
       "emoji": "🥚",
       "category": "Basis",
       "cheapest": {
-        "chain": "Kaufland",
-        "color": "#E10915",
-        "price": "3,20 €/10 St.",
+        "chain": "Aldi",
+        "color": "#00005f",
+        "price": "3,30 €/10 St.",
         "is_promo": true,
-        "brand": "Großenhainer Geflügelhof",
-        "raw_label": "Großenhainer Geflügelhof Eier · aus Bodenhaltung, HKL A, Größe M/L je 10-St.-Packg.",
-        "vs": "Aldi"
+        "brand": "Landfreude",
+        "raw_label": "Landfreude Bunte Eier · Gekocht und gefärbt; aus Bodenhaltung; 6er-Packung",
+        "vs": null
       },
-      "savings": "0,10 €",
+      "savings": "0,00 €",
       "is_30d_low": false,
-      "history_days": 148,
+      "history_days": 149,
       "spark": [
-        320,
         320,
         320,
         210,
@@ -620,10 +612,10 @@
         320,
         320,
         320,
-        320
+        320,
+        330
       ],
       "spark_dates": [
-        "2026-09-14",
         "2026-09-15",
         "2026-09-16",
         "2026-10-11",
@@ -652,114 +644,16 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "offers": [
-        {
-          "chain": "Kaufland",
-          "color": "#E10915",
-          "price": "3,20 €/10 St.",
-          "is_promo": true,
-          "brand": "Großenhainer Geflügelhof"
-        },
         {
           "chain": "Aldi",
           "color": "#00005f",
           "price": "3,30 €/10 St.",
           "is_promo": true,
           "brand": "Landfreude"
-        }
-      ]
-    },
-    {
-      "id": "bananen",
-      "name": "Bananen",
-      "spec": "lose",
-      "emoji": "🍌",
-      "category": "Obst",
-      "cheapest": {
-        "chain": "Aldi",
-        "color": "#00005f",
-        "price": "1,19 €/kg",
-        "is_promo": true,
-        "brand": null,
-        "raw_label": "Bananen · Lose Ware; Costa Rica, Ecuador, Guatemala, Kolumbien, Nicara",
-        "vs": null
-      },
-      "savings": "0,00 €",
-      "is_30d_low": false,
-      "history_days": 161,
-      "spark": [
-        88,
-        88,
-        88,
-        88,
-        88,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        169,
-        169,
-        169,
-        169,
-        169,
-        179,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        119,
-        119,
-        119,
-        119,
-        119,
-        119,
-        119
-      ],
-      "spark_dates": [
-        "2026-10-30",
-        "2026-10-31",
-        "2026-11-01",
-        "2026-11-02",
-        "2026-11-03",
-        "2026-11-15",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-21",
-        "2026-11-29",
-        "2026-11-30",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19"
-      ],
-      "offers": [
-        {
-          "chain": "Aldi",
-          "color": "#00005f",
-          "price": "1,19 €/kg",
-          "is_promo": true,
-          "brand": null
         }
       ]
     },
@@ -772,22 +666,21 @@
       "cheapest": {
         "chain": "Netto",
         "color": "#C9A100",
-        "price": "0,16 €/100 g",
+        "price": "0,25 €/100 g",
         "is_promo": true,
-        "brand": "Gutes Land",
-        "raw_label": "Gutes Land Naturjoghurt · gekühlt, 3,5% Fett 500 g",
+        "brand": "Thüringer Land",
+        "raw_label": "Thüringer Land Naturjoghurt · gekühlt, 3,5% Fett 400 g",
         "vs": null
       },
       "savings": "0,00 €",
       "is_30d_low": false,
-      "history_days": 153,
+      "history_days": 154,
       "spark": [
         16,
         16,
         16,
         16,
         16,
-        16,
         15,
         15,
         15,
@@ -811,10 +704,10 @@
         16,
         16,
         16,
-        16
+        16,
+        25
       ],
       "spark_dates": [
-        "2026-10-25",
         "2026-10-26",
         "2026-10-27",
         "2026-10-28",
@@ -843,15 +736,16 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "offers": [
         {
           "chain": "Netto",
           "color": "#C9A100",
-          "price": "0,16 €/100 g",
+          "price": "0,25 €/100 g",
           "is_promo": true,
-          "brand": "Gutes Land"
+          "brand": "Thüringer Land"
         }
       ]
     },
@@ -864,17 +758,16 @@
       "cheapest": {
         "chain": "Penny",
         "color": "#CD1414",
-        "price": "0,12 €/100 g",
+        "price": "0,17 €/100 g",
         "is_promo": true,
-        "brand": "San Fabio",
-        "raw_label": "San Fabio Spaghetti · Zu 100% aus Hartweizen, je 500 g",
+        "brand": "Naturgut",
+        "raw_label": "Naturgut Bio Spaghetti · Versch. Sorten, je 500 g",
         "vs": null
       },
       "savings": "0,00 €",
       "is_30d_low": false,
-      "history_days": 159,
+      "history_days": 160,
       "spark": [
-        17,
         17,
         17,
         17,
@@ -903,10 +796,10 @@
         12,
         12,
         12,
-        12
+        12,
+        17
       ],
       "spark_dates": [
-        "2026-10-28",
         "2026-10-30",
         "2026-10-31",
         "2026-11-01",
@@ -935,85 +828,83 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "offers": [
         {
           "chain": "Penny",
           "color": "#CD1414",
-          "price": "0,12 €/100 g",
+          "price": "0,17 €/100 g",
           "is_promo": true,
-          "brand": "San Fabio"
+          "brand": "Naturgut"
         }
       ]
     },
     {
-      "id": "quark",
-      "name": "Speisequark",
-      "spec": "Magerstufe",
-      "emoji": "🥣",
-      "category": "Molkerei",
+      "id": "reis",
+      "name": "Reis",
+      "spec": "Parboiled Langkorn",
+      "emoji": "🍚",
+      "category": "Basis",
       "cheapest": {
-        "chain": "Kaufland",
-        "color": "#E10915",
-        "price": "0,30 €/100 g",
+        "chain": "Rewe",
+        "color": "#cc0000",
+        "price": "3,58 €/kg",
         "is_promo": true,
-        "brand": "Milu",
-        "raw_label": "Milu Speisequark · 40 % Fett i. Tr. 40 % Fett i. Tr., gekühlt je 200-g-Packg.",
+        "brand": "Oryza",
+        "raw_label": "Oryza Reisspezialitäten · versch. Sorten, je 500-g-Btl.",
         "vs": null
       },
       "savings": "0,00 €",
       "is_30d_low": false,
-      "history_days": 159,
+      "history_days": 160,
       "spark": [
-        20,
-        20,
-        20,
-        20,
-        20,
-        28,
-        24,
-        24,
-        24,
-        40,
-        40,
-        40,
-        40,
-        40,
-        40,
-        40,
-        32,
-        32,
-        32,
-        32,
-        40,
-        40,
-        40,
-        40,
-        40,
-        30,
-        30,
-        30,
-        30,
-        30
+        278,
+        396,
+        396,
+        396,
+        396,
+        396,
+        396,
+        235,
+        235,
+        235,
+        235,
+        235,
+        235,
+        258,
+        258,
+        258,
+        258,
+        111,
+        111,
+        111,
+        111,
+        111,
+        111,
+        298,
+        298,
+        298,
+        298,
+        298,
+        298,
+        358
       ],
       "spark_dates": [
+        "2026-10-07",
         "2026-10-25",
         "2026-10-26",
         "2026-10-27",
         "2026-10-28",
         "2026-10-30",
         "2026-10-31",
-        "2026-11-01",
-        "2026-11-02",
-        "2026-11-03",
-        "2026-11-08",
-        "2026-11-09",
-        "2026-11-10",
-        "2026-11-11",
-        "2026-11-12",
-        "2026-11-13",
-        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-21",
         "2026-11-22",
         "2026-11-23",
         "2026-11-24",
@@ -1023,19 +914,22 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19"
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-20"
       ],
       "offers": [
         {
-          "chain": "Kaufland",
-          "color": "#E10915",
-          "price": "0,30 €/100 g",
+          "chain": "Rewe",
+          "color": "#cc0000",
+          "price": "3,58 €/kg",
           "is_promo": true,
-          "brand": "Milu"
+          "brand": "Oryza"
         }
       ]
     },
@@ -1046,22 +940,21 @@
       "emoji": "🌻",
       "category": "Basis",
       "cheapest": {
-        "chain": "Kaufland",
-        "color": "#E10915",
-        "price": "1,49 €/l",
+        "chain": "Lidl",
+        "color": "#0050aa",
+        "price": "1,59 €/l",
         "is_promo": true,
-        "brand": "K-Classic",
-        "raw_label": "K-Classic Sonnenblumenöl · reich an natürlichem Vitamin E je 1-l-Fl.",
+        "brand": "Vita D'or",
+        "raw_label": "Vita D'or Reines Sonnenblumenöl · Abgabe nur in haushaltsüblichen Mengen. Je 1 l",
         "vs": null
       },
       "savings": "0,00 €",
       "is_30d_low": false,
-      "history_days": 159,
+      "history_days": 160,
       "spark": [
         160,
         160,
         160,
-        160,
         139,
         139,
         139,
@@ -1087,10 +980,10 @@
         149,
         149,
         149,
-        149
+        149,
+        159
       ],
       "spark_dates": [
-        "2026-09-08",
         "2026-09-09",
         "2026-09-11",
         "2026-09-12",
@@ -1119,107 +1012,16 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "offers": [
         {
-          "chain": "Kaufland",
-          "color": "#E10915",
-          "price": "1,49 €/l",
+          "chain": "Lidl",
+          "color": "#0050aa",
+          "price": "1,59 €/l",
           "is_promo": true,
-          "brand": "K-Classic"
-        }
-      ]
-    },
-    {
-      "id": "toast",
-      "name": "Toastbrot",
-      "spec": "Weizen, geschnitten",
-      "emoji": "🍞",
-      "category": "Basis",
-      "cheapest": {
-        "chain": "Kaufland",
-        "color": "#E10915",
-        "price": "0,13 €/100 g",
-        "is_promo": true,
-        "brand": "K-Classic",
-        "raw_label": "K-Classic Sandwichtoast Weizen vegan · oder Vollkorn je 750-g-Packg.",
-        "vs": null
-      },
-      "savings": "0,00 €",
-      "is_30d_low": false,
-      "history_days": 148,
-      "spark": [
-        18,
-        18,
-        18,
-        18,
-        13,
-        13,
-        13,
-        13,
-        13,
-        13,
-        24,
-        24,
-        24,
-        24,
-        15,
-        15,
-        15,
-        15,
-        15,
-        15,
-        20,
-        20,
-        20,
-        20,
-        20,
-        13,
-        13,
-        13,
-        13,
-        13
-      ],
-      "spark_dates": [
-        "2026-11-11",
-        "2026-11-12",
-        "2026-11-13",
-        "2026-11-14",
-        "2026-11-15",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-21",
-        "2026-11-22",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-28",
-        "2026-11-29",
-        "2026-11-30",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-07",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19"
-      ],
-      "offers": [
-        {
-          "chain": "Kaufland",
-          "color": "#E10915",
-          "price": "0,13 €/100 g",
-          "is_promo": true,
-          "brand": "K-Classic"
+          "brand": "Vita D'or"
         }
       ]
     },
@@ -1230,19 +1032,18 @@
       "emoji": "🧅",
       "category": "Gemüse",
       "cheapest": {
-        "chain": "Netto",
-        "color": "#C9A100",
-        "price": "0,80 €/kg",
+        "chain": "Rewe",
+        "color": "#cc0000",
+        "price": "2,49 €/kg",
         "is_promo": true,
-        "brand": null,
-        "raw_label": "Zwiebeln XXL · 5 kg Sack Deutschland, Kl. II",
+        "brand": "Rewe Feine Welt",
+        "raw_label": "Rewe Feine Welt Süße Speisezwiebeln · Kl. I, je 1 kg",
         "vs": null
       },
       "savings": "0,00 €",
       "is_30d_low": false,
-      "history_days": 162,
+      "history_days": 163,
       "spark": [
-        99,
         99,
         66,
         50,
@@ -1271,10 +1072,10 @@
         80,
         80,
         80,
-        80
+        80,
+        249
       ],
       "spark_dates": [
-        "2026-10-28",
         "2026-10-30",
         "2026-11-01",
         "2026-11-02",
@@ -1303,15 +1104,16 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "offers": [
         {
-          "chain": "Netto",
-          "color": "#C9A100",
-          "price": "0,80 €/kg",
+          "chain": "Rewe",
+          "color": "#cc0000",
+          "price": "2,49 €/kg",
           "is_promo": true,
-          "brand": null
+          "brand": "Rewe Feine Welt"
         }
       ]
     }
